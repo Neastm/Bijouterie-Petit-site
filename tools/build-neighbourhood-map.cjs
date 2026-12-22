@@ -6,6 +6,11 @@ async function first(urls){const errors=[];for(const u of urls){try{return await
 function attr(s,name){return (s.match(new RegExp('\\b'+name+'="([^"]*)"'))||[])[1];}
 function tags(s){const t={};for(const m of s.matchAll(/<tag\b([^>]+)\/>/g))t[attr(m[1],'k')]=attr(m[1],'v');return t;}
 async function main(){
+ if(fs.existsSync('dist/media/centre.svg') && fs.readFileSync('dist/site.js','utf8').includes('media/centre.svg')){
+  if(!fs.readFileSync('dist/media/centre.svg','utf8').includes('<svg'))throw Error('Invalid map')
+  console.log('Bundled V14 map verified.')
+  return
+ }
  const out='dist/assets/ales-neighbourhood.svg',metaOut='dist/assets/ales-neighbourhood.json';
  if(fs.existsSync(out)&&fs.existsSync(metaOut)){console.log('Verified neighbourhood map is already bundled.');return;}
  const q=encodeURIComponent('18 rue saint vincent 30100 ales');

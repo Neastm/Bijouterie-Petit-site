@@ -1,0 +1,7 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Les trois finitions · Bijouterie Petit</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="vitrines.css"><link rel="stylesheet" href="motion.css">
+<style>body{text-align:center;padding:5vh 0}h1{font-size:clamp(38px,6vw,80px)}main{display:grid;gap:4vh;margin:4vh auto;width:95%;max-width:1450px}a{display:block}section{display:flex;box-shadow:0 7px 17px #20120b33}a .plate{width:50%;--rail:13px!important;cursor:pointer}h2{font-size:2rem;margin:21px 0 9px}small{border-bottom:1px solid;padding-bottom:4px}@media(min-width:850px){main{grid-template-columns:repeat(3,1fr);gap:2vw}}</style>
+<body><p class="label">Bijouterie Petit · Alès</p><h1>Les bois de la vitrine</h1><main></main>
+<script>for(const [id,title] of Object.entries({noyer:'Noyer et laiton',chene:'Chêne clair',ebene:'Ébène à double filet'})){
+ document.querySelector('main').insertAdjacentHTML('beforeend','<a data-cadre="'+id+'" href="./?cadre='+id+'#vitrines"><section>'+['herbelin','pierres'].map(k=>'<span class="plate"><span class="glass"><img src="media/'+k+'.webp" alt=""></span></span>').join('')+'</section><h2>'+title+'</h2><small>Voir en mouvement →</small></a>')
+}</script></body></html>

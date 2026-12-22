@@ -1,74 +1,86 @@
 <!doctype html>
-<html lang="fr">
-<head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Bijouterie Petit à Alès — Bijoutier & horloger depuis 1948</title>
-  <meta name="description" content="Depuis 1948, la Bijouterie Petit vous accueille au 18 rue Saint-Vincent à Alès. Montres, bijoux, créations et réparations : découvrez une maison familiale.">
-  <meta name="robots" content="noindex,nofollow">
-  <meta name="theme-color" content="#f8f1e7">
-  <meta property="og:title" content="Bijouterie Petit — L'éclat des instants précieux">
-  <meta property="og:description" content="Bijoutier et horloger à Alès, de père en fils depuis 1948.">
-  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-
-  
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"JewelryStore","@id":"https://bijouterie-petit-ales.natesm.chatgpt.site/#boutique","name":"Bijouterie Petit","telephone":"+33466521000","foundingDate":"1948","address":{"@type":"PostalAddress","streetAddress":"18 rue Saint-Vincent","postalCode":"30100","addressLocality":"Alès","addressCountry":"FR"},"description":"Bijouterie et horlogerie familiale à Alès depuis 1948. Création et réparation de bijoux et montres."}</script>
-<meta property="og:image" content="./assets/presentation-facade.jpg"><link rel="stylesheet" href="./counter-v2.css?v=2"><link rel="stylesheet" href="./maison.css?v=1"><link rel="stylesheet" href="./arrival.css?v=1"><link rel="stylesheet" href="./brochure-counter.css?v=1"><link rel="stylesheet" href="./editorial-sections.css?v=1"><link rel="stylesheet" href="./smooth-scroll.css?v=1"><link rel="stylesheet" href="./exclusivities.css?v=1"><link rel="stylesheet" href="./refinement.css?v=6"></head>
-<body>
-<a class="skip-link" href="#maison">Aller au contenu</a>
-<header class="site-header"><a class="brand" href="#accueil" aria-label="Bijouterie Petit, accueil">PETIT</a><nav class="desktop-nav" aria-label="Navigation principale"><a href="#maison">La maison</a><a href="#univers">Nos univers</a><a href="#atelier">L’atelier</a><a href="#boutique">La boutique</a></nav><div class="header-actions"><a class="button" href="#rendez-vous">Rendez-vous</a><button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="card-nav"><span></span><span></span></button></div><nav class="card-nav" id="card-nav" aria-label="Navigation mobile" inert><a href="#maison">La maison</a><a href="#univers">Nos univers</a><a href="#atelier">L’atelier</a><a href="#rendez-vous">Nous rencontrer</a></nav></header>
-<main><section class="counter-hero" id="accueil" aria-label="Présentation de nos montres et bijoux au comptoir">
-<div class="counter-stage">
-<h1 class="sr-only">Bijouterie Petit, votre bijoutier et horloger à Alès depuis 1948</h1>
-<div class="counter-room"><img class="counter-background" src="./assets/side-counter.jpg" alt="" width="1672" height="941" fetchpriority="high">
-<div class="counter-stationery"><div class="counter-paper-parallax">
-<div class="brand-brochure" aria-hidden="true"><div class="counter-signature"><img src="./assets/petit-wordmark.svg" alt="" width="230" height="80"></div></div>
-<div class="counter-brochure"><img src="./assets/editorial-brochure.png" alt="Brochure de la maison : un portrait portant un collier et des boucles d’oreilles" width="1536" height="1024" decoding="async" fetchpriority="high"><nav class="brochure-links" aria-label="Découvrir nos univers"><a href="#bijoux">Bijoux</a><a href="#montres">Montres</a><a href="#atelier">Atelier</a></nav></div>
-</div></div></div>
-<div class="counter-parallax" aria-label="Montres et bijoux présentés au défilement">
-<div class="counter-slide" role="group" aria-label="Une montre Tissot présentée dans son coffret" hidden><div class="counter-object"><div class="counter-arrival"><div class="counter-contact-shadow" aria-hidden="true"></div><img src="./assets/watch-refined.png" alt="Une seule main gantée de blanc présente depuis la droite une montre Tissot PRX à cadran bleu dans son coffret ouvert" width="1536" height="1024" decoding="async" fetchpriority="high"></div></div></div>
-<div class="counter-slide ring" role="group" aria-label="Une bague présentée dans son écrin rouge" hidden><div class="counter-object"><div class="counter-arrival"><div class="counter-contact-shadow" aria-hidden="true"></div><img src="./assets/ring-refined.png" alt="Une seule main gantée de blanc présente depuis la droite une bague avec petit diamant dans un écrin rouge ouvert" width="1536" height="1024" decoding="async" ></div></div></div>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bijouterie Petit à Alès | Joaillerie, horlogerie et atelier</title>
+<meta name="description" content="Bijouterie familiale depuis 1948 à Alès. Bijoux sur mesure, montres et réparations toutes marques au 18 rue Saint-Vincent. Rendez-vous par téléphone.">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#180e09">
+<link rel="icon" type="image/png" sizes="32x32" href="media/p-solaire-32.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="media/p-solaire.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="media/p-solaire-180.png">
+<link rel="stylesheet" href="vendor/leaflet.css"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="vitrines.css"><script defer src="vendor/leaflet.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"JewelryStore","name":"Bijouterie Petit","foundingDate":"1948","telephone":"+33466521000","address":{"@type":"PostalAddress","streetAddress":"18 rue Saint-Vincent","postalCode":"30100","addressLocality":"Alès","addressCountry":"FR"}}</script>
+<script defer src="vendor/gsap.min.js"></script><link rel="stylesheet" href="motion.css">
+<script defer src="site.js"></script>
+<link rel="stylesheet" href="maison.css"><script defer src="vendor/reveal.js"></script></head><body>
+<script>if(!location.hash||location.hash==='#accueil'){document.body.className='waiting soleil';setTimeout(()=>document.body.classList.remove('waiting'),9000)}</script>
+<div id="intro" aria-hidden="true"><div id="gold"></div><svg id="sun" viewBox="-80 -80 160 160" aria-hidden="true"><defs><linearGradient id="foil" x1="0%" y1="0%" x2="95%" y2="100%"><stop stop-color="#aa7435"/><stop offset=".46" stop-color="#fff1bc"/><stop offset="1" stop-color="#ce9445"/></linearGradient></defs><g stroke="#ebc78a" stroke-width="1"><path transform="rotate(0.0)" d="M0 -46V-69"/><path transform="rotate(7.5)" d="M0 -46V-53"/><path transform="rotate(15.0)" d="M0 -46V-61"/><path transform="rotate(22.5)" d="M0 -46V-53"/><path transform="rotate(30.0)" d="M0 -46V-69"/><path transform="rotate(37.5)" d="M0 -46V-53"/><path transform="rotate(45.0)" d="M0 -46V-61"/><path transform="rotate(52.5)" d="M0 -46V-53"/><path transform="rotate(60.0)" d="M0 -46V-69"/><path transform="rotate(67.5)" d="M0 -46V-53"/><path transform="rotate(75.0)" d="M0 -46V-61"/><path transform="rotate(82.5)" d="M0 -46V-53"/><path transform="rotate(90.0)" d="M0 -46V-69"/><path transform="rotate(97.5)" d="M0 -46V-53"/><path transform="rotate(105.0)" d="M0 -46V-61"/><path transform="rotate(112.5)" d="M0 -46V-53"/><path transform="rotate(120.0)" d="M0 -46V-69"/><path transform="rotate(127.5)" d="M0 -46V-53"/><path transform="rotate(135.0)" d="M0 -46V-61"/><path transform="rotate(142.5)" d="M0 -46V-53"/><path transform="rotate(150.0)" d="M0 -46V-69"/><path transform="rotate(157.5)" d="M0 -46V-53"/><path transform="rotate(165.0)" d="M0 -46V-61"/><path transform="rotate(172.5)" d="M0 -46V-53"/><path transform="rotate(180.0)" d="M0 -46V-69"/><path transform="rotate(187.5)" d="M0 -46V-53"/><path transform="rotate(195.0)" d="M0 -46V-61"/><path transform="rotate(202.5)" d="M0 -46V-53"/><path transform="rotate(210.0)" d="M0 -46V-69"/><path transform="rotate(217.5)" d="M0 -46V-53"/><path transform="rotate(225.0)" d="M0 -46V-61"/><path transform="rotate(232.5)" d="M0 -46V-53"/><path transform="rotate(240.0)" d="M0 -46V-69"/><path transform="rotate(247.5)" d="M0 -46V-53"/><path transform="rotate(255.0)" d="M0 -46V-61"/><path transform="rotate(262.5)" d="M0 -46V-53"/><path transform="rotate(270.0)" d="M0 -46V-69"/><path transform="rotate(277.5)" d="M0 -46V-53"/><path transform="rotate(285.0)" d="M0 -46V-61"/><path transform="rotate(292.5)" d="M0 -46V-53"/><path transform="rotate(300.0)" d="M0 -46V-69"/><path transform="rotate(307.5)" d="M0 -46V-53"/><path transform="rotate(315.0)" d="M0 -46V-61"/><path transform="rotate(322.5)" d="M0 -46V-53"/><path transform="rotate(330.0)" d="M0 -46V-69"/><path transform="rotate(337.5)" d="M0 -46V-53"/><path transform="rotate(345.0)" d="M0 -46V-61"/><path transform="rotate(352.5)" d="M0 -46V-53"/></g><circle r="40" stroke="url(#foil)"/><circle r="36" stroke="#af8352" stroke-width=".5"/><path fill="url(#foil)" stroke="none" fill-rule="evenodd" d="M-16 -23 H1 C24 -23 23 4 1 4 H-4 V19 L4 21 V22 H-16 V21 L-11 19 V-20 L-16 -22Z M-4 -21 V2 H0 C14 2 14 -21 0 -21Z"/></svg></div>
+<header>
+<button data-open="menu" aria-label="Menu"><svg viewBox="0 0 28 24"><path d="M1 8H27M1 16H27"/></svg><span>Menu</span></button>
+<a href="#accueil" class="logo"><img src="media/logo.webp" alt="Bijouterie Petit"></a>
+<div><a href="#boutique" aria-label="Trouver la boutique"><svg viewBox="0 0 24 24"><path d="M20 10Q20 15 12 22Q4 15 4 10A8 8 0 1 1 20 10Z"/><circle cx="12" cy="10" r="3"/></svg></a>
+<button data-open="rdv" aria-label="Prendre rendez-vous"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10H21M7 2V7M17 2V7M7 15H11"/></svg><span>Prendre rendez-vous</span></button></div>
+</header>
+<main><div class="passage">
+<section id="accueil" aria-label="Les univers de la bijouterie" aria-roledescription="carrousel">
+<img draggable="false" class="scene active" src="media/facade.webp" alt="La Bijouterie Petit à la tombée du jour, rue Saint-Vincent" fetchpriority="high"><img draggable="false" class="scene" aria-hidden="true" data-src="media/ad-pierres.webp" alt="Bague à pierre verte et épaules ajourées" fetchpriority="high">
+<img draggable="false" class="scene" data-src="media/ad-herbelin.webp" alt="Herbelin rectangulaire sur cuir cognac" aria-hidden="true">
+<img draggable="false" class="scene" data-src="media/etabli.webp" alt="Ajustage d’une alliance à la lime sur une cheville en bois" aria-hidden="true">
+<div class="copy">
+<p class="label">À Alès depuis 1948</p>
+<div aria-live="off"><h1>Bijoutier <em>&amp; horloger</em></h1>
+<a class="cta" id="discover" href="#vitrines">
+<span class="action-label">Explorer les vitrines</span>
+<span class="action-arrow" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></span></a></div>
 </div>
-<div class="counter-progress" aria-hidden="true"><span class="counter-progress-fill"></span></div>
-</div>
+<div class="controls"><div class="tabs"><button aria-pressed="true">Maison</button><button aria-pressed="false">Joaillerie</button><button aria-pressed="false">Horlogerie</button><button aria-pressed="false">Atelier</button></div>
+</div></section>
+<div id="vitrines"><section class="showroom" aria-label="Les vitrines" aria-roledescription="carrousel">
+<p class="label">En vitrine</p><h2><span>Herbelin</span></h2>
+<div class="viewport"><div class="track"></div></div>
+</section></div></div>
+<dialog id="viewer" aria-label="Vitrine en grand"><button class="close" aria-label="Fermer">×</button><img alt=""><p></p></dialog>
+<section id="maison" class="split"><div class="album"><div class="frame"><img src="media/interieur.webp" loading="lazy" alt="Les comptoirs et vitrines de la maison Petit"></div><span>Depuis 1948</span></div><div><p class="label">Maison Petit · Alès</p><h2>Une histoire <em>de famille</em></h2>
+<p>En 1948, Alexandre Petit ouvre sa bijouterie à Alès. Son fils Michel, puis Cyril Petit, prolongent cette histoire avec une passion commune pour les pierres précieuses.</p></div></section>
+<section class="partners" aria-label="Les marques en vitrine"><div class="brands"><div>
+<span role="img" aria-label="Herbelin" style="--mark:url(media/marques/herbelin.svg);--w:150px"></span><span role="img" aria-label="Pandora" style="--mark:url(media/marques/pandora.svg);--w:115px"></span><span role="img" aria-label="Seiko" style="--mark:url(media/marques/seiko.svg);--w:92px"></span><span role="img" aria-label="Agatha" style="--mark:url(media/marques/agatha.svg);--w:108px"></span><span role="img" aria-label="Tissot" style="--mark:url(media/marques/tissot.svg);--w:139px"></span><span role="img" aria-label="Marcello Pane" style="--mark:url(media/marques/pane.svg);--w:126px"></span><span role="img" aria-label="Jourdan" style="--mark:url(media/marques/jourdan.svg);--w:118px"></span><span role="img" aria-label="Diamanti" style="--mark:url(media/marques/diamanti.svg);--w:108px"></span><span role="img" aria-label="Satellite" style="--mark:url(media/marques/satellite.svg);--w:122px"></span></div></div></section>
+<section class="duo">
+<article id="joaillerie"><div class="frame"><img loading="lazy" src="media/ad-perles.webp" alt="Pendentif à perle sombre"></div>
+<div class="editorial"><h2>Joaillerie</h2><p>Une perle aux reflets changeants, un solitaire ou une alliance. En boutique, prenez le temps de voir comment chaque pièce capte la lumière sur votre peau.</p><button class="line" data-open="rdv">Préparer un essayage</button></div></article>
+<article id="horlogerie"><div class="frame"><img loading="lazy" src="media/ad-seiko.webp" alt="Montre Seiko à cœur ouvert"></div>
+<div class="editorial"><h2>Horlogerie</h2><p>Une montre féminine chez Herbelin, un modèle sportif chez Tissot ou une automatique Seiko à cœur ouvert ? Essayez différents cadrans et bracelets au poignet.</p><button class="line" data-open="rdv">Choisir une montre</button></div></article>
 </section>
-<section class="counter-storefront" id="boutique">
-<div class="counter-wood-lip" aria-hidden="true"><img src="./assets/side-counter.jpg" alt="" width="1672" height="941" decoding="async"></div>
-<img class="storefront-background" src="./assets/presentation-facade.jpg" alt="Reconstitution de face de la devanture de la Bijouterie Petit" width="1672" height="941" loading="lazy">
-<div class="storefront-copy liquid-glass glass-panel"><h2>Votre bijouterie<br>à <em>Alès.</em></h2><address>18 rue Saint-Vincent<br>30100 Alès</address><div class="storefront-actions"><a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=Bijouterie+Petit+18+rue+Saint-Vincent+30100+Al%C3%A8s" target="_blank" rel="noopener">Nous trouver</a><a class="button button-brown" href="#rendez-vous">Prendre rendez-vous</a></div></div>
-</section>
-<section class="arrival-section section-pad" id="venir" aria-labelledby="arrival-title"><div class="arrival-copy">
-    <div class="arrival-kicker">Votre adresse à Alès</div>
-    <h2 id="arrival-title">Au cœur<br>d’<em>Alès.</em></h2>
-    <address>18 rue Saint-Vincent<br>30100 Alès</address>
-    <fieldset class="travel-modes"><legend class="sr-only">Votre mode de déplacement</legend>
-      <label><input type="radio" name="travel-mode" value="walking" checked><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="14" cy="4" r="2"/><path d="m7 21 4-8 3 3v5M7 12l3-5 4 1 3 5 4 1M10 7l1 6"/></svg>À pied</span></label>
-      <label><input type="radio" name="travel-mode" value="driving"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 10 2-5h12l2 5v8H4zM4 10h16M7 14h2m6 0h2M6 18v3m12-3v3"/></svg>En voiture</span></label>
-    </fieldset>
-    <div class="arrival-actions"><a class="button" id="route-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Bijouterie+Petit+18+rue+Saint-Vincent+30100+Al%C3%A8s+France&amp;travelmode=walking" target="_blank" rel="noopener">Itinéraire à pied</a><button id="copy-address" class="copy-address" type="button">Copier l’adresse</button></div>
-    <p class="address-status" id="address-status" role="status" aria-live="polite"></p>
-  </div>
-<div class="address-card neighbourhood-card" aria-label="Plan du quartier de la boutique">
- <div class="map-art"><img src="./assets/ales-neighbourhood.svg?v=2" alt="Plan réel du centre d’Alès : la rue Saint-Vincent est mise en évidence" width="1200" height="950" loading="lazy"></div>
- <div class="map-photo-marker"><img src="./assets/presentation-facade.jpg" alt="La devanture de la Bijouterie Petit" width="1672" height="941" loading="lazy"></div>
- <span class="map-place-label">Bijouterie Petit</span>
- <div class="map-compass" aria-hidden="true">N<svg viewBox="0 0 16 24"><path d="m8 1 6 20-6-5-6 5Z"/><path d="M8 1v15"/></svg></div>
- <div class="map-attribution"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a> · IGN / BAN</div>
- <div class="local-map" id="local-map" hidden></div>
- <button class="map-toggle" id="show-map" type="button" aria-expanded="false" aria-controls="local-map">Explorer la carte</button>
+<section class="sport"><img loading="lazy" src="media/ad-tissot.webp" alt="Détail du chronographe à aiguille jaune"><div><p class="label">Tissot</p><h2>Le temps <em>du sport</em></h2><button class="line" id="chrono">Voir la vitrine Tissot</button></div></section><section id="atelier" class="split"><div class="frame"><img loading="lazy" src="media/sertissage.webp" alt="Un artisan ajuste une pierre à la pince"></div>
+<div><p class="label">L’atelier</p><h2>Création &amp; <em>réparation</em></h2>
+<details open><summary>Bijou sur mesure</summary><p>Une photo, un croquis ou une simple idée suffit pour commencer. Nous étudions avec vous la forme, le métal et le choix des pierres.</p></details>
+<details><summary>Expertise privée de bijoux</summary><p>Apportez votre bijou et, si vous les avez, ses certificats. <a class="line" href="#pour-toujours">Découvrir le service de Cyril Petit</a></p></details>
+<details><summary>Réparation de bijoux et de montres</summary><p>Nous accueillons les bijoux et les montres de toutes marques. Apportez la pièce en boutique pour que nous puissions examiner le fermoir, le sertissage ou le mécanisme concerné.</p></details>
+<button data-open="rdv" class="line">Parler à l’atelier</button></div></section>
+<section id="boutique" class="split">
+<div><p class="label">Venir à la boutique</p><h2>18, rue <em>Saint-Vincent</em></h2><p>30100 Alès · Centre-ville</p>
+<div class="travel" role="group" aria-label="Comment venez-vous ?">
+<button aria-pressed="true" aria-controls="pied">À pied</button>
+<button aria-pressed="false" aria-controls="auto">En voiture</button>
+<button aria-pressed="false" aria-controls="train">Gare &amp; bus</button></div>
+<div id="pied" class="trip"><p>À l’angle, repérez les stores clairs marqués « Petit » au-dessus des vitrines.</p><a class="cta route" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=walking&amp;destination=Bijouterie+Petit+18+rue+Saint-Vincent+30100+Al%C3%A8s+France">Itinéraire à pied</a></div>
+<div id="auto" class="trip" hidden><p>Garez-vous au parking de l’Abbaye, rue de la République. Rejoignez ensuite la rue Saint-Vincent à pied.</p><a class="cta" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;destination=Parking+de+l%27Abbaye+Rue+de+la+R%C3%A9publique+30100+Al%C3%A8s">Aller au parking</a><a class="line" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=walking&amp;destination=Bijouterie+Petit+18+rue+Saint-Vincent+30100+Al%C3%A8s+France&amp;origin=Parking+de+l%27Abbaye+Rue+de+la+R%C3%A9publique+30100+Al%C3%A8s">Du parking à la boutique</a></div>
+<div id="train" class="trip" hidden><p>Depuis la gare routière, les navettes gratuites Alès’Y desservent le centre-ville.</p><a class="cta" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=walking&amp;destination=Bijouterie+Petit+18+rue+Saint-Vincent+30100+Al%C3%A8s+France&amp;origin=Gare+SNCF+Al%C3%A8s+30100">À pied depuis la gare</a><a class="line" href="https://www.ales.fr/transports-et-stationnement/transports/se-deplacer-avec-les-navettes-gratuites/">Plan des navettes</a></div>
+<a class="contactlink" href="tel:+33466521000">Horaires et accueil · <span>04 66 52 10 00</span></a></div>
+<figure><div id="map" aria-label="Plan interactif du centre d’Alès"></div><button class="reset">Recentrer</button><figcaption><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a> · IGN / BAN</figcaption></figure></section>
+<section id="pour-toujours" aria-labelledby="titre-service">
+<div class="signature">
+<svg viewBox="0 0 120 102" aria-hidden="true"><path d="M60 13C28 -16 28 42 60 13S92 42 60 13" stroke="#ad7335" stroke-width="2"/><g stroke="#795531"><path fill="#f3e5ce" d="M11 46L34 26H86L109 46L60 96Z"/><path d="M11 46H109M34 26L39 46L60 96L81 46L86 26M39 46L60 26L81 46M11 46L39 46L25 34M109 46L81 46L95 34"/></g></svg>
+<h2 id="titre-service">Un bijou <em>pour toujours</em></h2>
+<p>par Cyril Petit</p></div>
+<div class="prestations">
+<p class="label">Sur rendez-vous à Alès</p>
+<h3>Expertise privée de bijoux</h3><p>Apportez votre bijou et ses éventuels certificats pour en faire estimer la valeur.</p>
+<h3>Transformation</h3><p>Une bague héritée, un pendentif que vous ne portez plus… Imaginez avec Cyril un nouveau bijou à partir de l’ancien.</p>
+<h3>Bijoux d’occasion</h3><p>Vous souhaitez vendre un bijou ou acheter une pièce d’occasion ? Parlez de votre projet avec Cyril.</p>
+<a class="cta" href="mailto:cyril@bijouteriepetit.fr?subject=Rendez-vous%20%E2%80%93%20Un%20bijou%20pour%20toujours">Écrire à Cyril Petit</a>
+<span>cyril@bijouteriepetit.fr</span>
 </div></section>
-
-<section class="exclusivities" id="exclusivites" aria-labelledby="exclusivities-title"><h2 id="exclusivities-title">Nos exclusivités</h2><div class="logoloop" role="region" aria-label="Les marques présentées par la Bijouterie Petit"><div class="logoloop__track"><ul class="logoloop__list"><li class="logoloop__item" data-brand="tissot"><img src="./assets/brands/tissot.svg" alt="Tissot" loading="lazy" decoding="async" draggable="false" width="150" height="42"></li><li class="logoloop__item" data-brand="pandora"><img src="./assets/brands/pandora.svg" alt="Pandora" loading="lazy" decoding="async" draggable="false" width="150" height="42"></li><li class="logoloop__item" data-brand="seiko"><img src="./assets/brands/seiko.svg" alt="Seiko" loading="lazy" decoding="async" draggable="false" width="150" height="42"></li><li class="logoloop__item" data-brand="herbelin"><img src="./assets/brands/herbelin.svg" alt="Herbelin" loading="lazy" decoding="async" draggable="false" width="150" height="42"></li><li class="logoloop__item" data-brand="festina"><img src="./assets/brands/festina.png" alt="Festina" loading="lazy" decoding="async" draggable="false" width="150" height="42"></li></ul></div></div></section>
-<section class="maison section-pad" id="maison" aria-labelledby="family-title"><div class="family-layout">
-<figure class="family-visual"><div class="family-image-frame"><div class="family-image-inner"><img src="./assets/craft-editorial.jpg" alt="Illustration contemporaine d’un geste de précision sur un bijou" width="1536" height="1024" loading="lazy"></div></div><div class="family-year"><span>Depuis</span><strong>1948</strong></div></figure>
-<div class="family-copy"><h2 id="family-title">Une histoire<br>de <em>famille.</em></h2><p>Fondée par Alexandre Petit en 1948, notre bijouterie familiale transmet son savoir-faire de père en fils, de Michel à Cyril Petit.</p><a class="underlined" href="#boutique">Visiter la boutique</a>
-<div class="family-lineage-wrap"><span class="lineage-progress" aria-hidden="true"></span><ol class="family-lineage" aria-label="Trois générations de la famille Petit"><li>Alexandre<span>Petit</span></li><li>Michel<span>Petit</span></li><li>Cyril<span>Petit</span></li></ol></div></div>
-</div></section>
-<section class="univers section-pad" id="univers"><div class="section-heading"><h2>Bijoux &amp;<br><em>montres.</em></h2></div><div class="universe-grid">
-<article id="bijoux" class="collection-scene"><div class="collection-visual"><div class="collection-photo"><img src="./assets/collection-ring.jpg" alt="Composition d’un écrin bordeaux avec une bague diamant sur du suède crème" width="1536" height="1024" loading="lazy"></div></div><div class="collection-copy"><h3>Bijoux &amp; pierres précieuses</h3><p>L’or, l’argent, l’éclat du diamant et la couleur des pierres. Des pièces à offrir, à porter et à transmettre.</p><a class="underlined" href="#rendez-vous">Trouver votre bijou</a></div></article>
-<article id="montres" class="collection-scene"><div class="collection-visual"><div class="collection-photo"><img src="./assets/collection-watch.jpg" alt="Composition d’un coffret Tissot ouvert avec une montre en acier à cadran bleu glacier" width="1536" height="1024" loading="lazy"></div></div><div class="collection-copy"><h3>Le goût de l’horlogerie</h3><p>Découvrez notre sélection de montres et bénéficiez de conseils en boutique.</p><a class="underlined" href="#rendez-vous">Choisir votre montre</a></div></article>
-</div></section>
-<section class="atelier section-pad" id="atelier"><div class="atelier-intro"><h2 data-reveal>Création &amp;<br><em>réparation.</em></h2><p>Création de bijoux sur mesure et réparation de bijoux et de montres toutes marques.</p></div><div class="service-list"><details open><summary>Créer un bijou qui vous ressemble<span class="plus"></span></summary><p>Un bijou sur mesure, imaginé avec vous et réalisé dans notre atelier.</p></details><details><summary>Comprendre les pierres précieuses<span class="plus"></span></summary><p>Diamants, rubis, saphirs, émeraudes : bénéficiez de notre connaissance des pierres pour choisir votre bijou.</p></details><details><summary>Réparer et faire durer<span class="plus"></span></summary><p>Apportez vos bijoux et montres en boutique pour étudier leur réparation, quelle que soit la marque.</p></details></div></section>
-<section class="faq section-pad"><h2 data-reveal>Avant votre visite.</h2><div class="faq-grid"><details><summary>Peut-on demander une création sur mesure ?<span class="plus"></span></summary><p>Oui. La maison dispose d'un atelier de création et propose de fabriquer un bijou selon vos désirs. Un échange en boutique permet de préciser votre projet.</p></details><details><summary>Réparez-vous les montres et les bijoux ?<span class="plus"></span></summary><p>Un service de réparation de montres et de bijoux toutes marques est proposé. Contactez la boutique ou présentez votre pièce pour connaître les possibilités de prise en charge.</p></details></div></section>
-<section class="contact section-pad" id="rendez-vous"><div class="contact-intro liquid-glass glass-panel"><h2 data-reveal>Votre visite<br>en <em>boutique.</em></h2><a class="phone" href="tel:+33466521000">04 66 52 10 00</a></div><form id="appointment-form" class="liquid-glass glass-panel"><h3>Votre rendez-vous</h3><fieldset><legend class="sr-only">Motif de votre visite</legend><label class="choice"><input type="radio" name="subject" value="Horlogerie" checked><span>Horlogerie</span></label><label class="choice"><input type="radio" name="subject" value="Bijouterie"><span>Bijouterie</span></label><label class="choice"><input type="radio" name="subject" value="Atelier"><span>Atelier</span></label></fieldset><label class="field">Votre nom<input name="name" autocomplete="name" required placeholder="Prénom et nom"></label><label class="field">Votre e-mail<input name="email" type="email" autocomplete="email" required placeholder="vous@exemple.fr"></label><label class="field">Votre projet<textarea name="message" rows="2" placeholder="Parlez-nous de votre envie"></textarea></label><button class="button submit-button" type="submit">Demander un rendez-vous</button><p id="form-status" role="status"></p><p class="form-note">Rendez-vous par téléphone. Formulaire en cours de connexion.</p></form></section></main><noscript><style>.site-header{opacity:1;visibility:visible;transform:translate(-50%,0)}.counter-slide:first-child[hidden]{display:block}</style></noscript>
-<footer><a class="footer-brand" href="#accueil">PETIT</a><p>Bijoutier & horloger à Alès depuis 1948.</p><a href="tel:+33466521000">04 66 52 10 00</a><span>© <span id="current-year">2026</span> Bijouterie Petit</span></footer><script type="module" src="./counter-experience.js?v=10"></script></body></html>
-
+</main>
+<footer><a href="#accueil" class="logo"><img src="media/logo.webp" alt="Bijouterie Petit, retour à l’accueil"></a><p>Vitrines et vues de la boutique retouchées par IA. Gros plans reconstitués. Modèles et disponibilités à confirmer en boutique.</p><a href="#accueil">Haut de page</a></footer>
+<dialog id="menu" aria-label="Navigation"><button class="close" aria-label="Fermer">×</button><nav><a href="#vitrines">Les vitrines</a><a href="#maison">La maison</a><a href="#joaillerie">Joaillerie</a><a href="#horlogerie">Horlogerie</a><a href="#atelier">L’atelier</a><a href="#boutique">La boutique</a><a href="#pour-toujours">Un bijou pour toujours</a></nav><button data-open="rdv" class="cta">Prendre rendez-vous</button></dialog>
+<dialog id="rdv" aria-labelledby="titre"><button class="close" aria-label="Fermer">×</button><p class="label">Bijouterie Petit · Alès</p><h2 id="titre">Prendre <em>rendez-vous</em></h2><p>Appelez la boutique pour choisir ensemble le jour et l’heure de votre visite.</p><a class="cta" href="tel:+33466521000">Appeler le 04 66 52 10 00</a><a class="line" href="#boutique">18, rue Saint-Vincent, Alès</a></dialog>
+<div class="dock" role="group" aria-label="Accès rapides"><a href="tel:+33466521000" title="Appeler" aria-label="Appeler la boutique"><svg viewBox="0 0 24 24"><path d="M6 3H4a2 2 0 0 0-2 2c1 9 8 16 17 17a2 2 0 0 0 2-2v-3q0-1-1-1.3l-4-1.3q-1-.3-1.7.4l-1.6 1.6a16 16 0 0 1-5.2-5.2l1.6-1.6q.7-.7.4-1.7l-1.4-4Q8 3 6 3Z"/></svg></a><a href="#boutique" title="Venir" aria-label="Itinéraire et stationnement"><svg viewBox="0 0 24 24"><path d="M20 10Q20 15 12 22Q4 15 4 10A8 8 0 1 1 20 10Z"/><circle cx="12" cy="10" r="3"/></svg></a><button type="button" aria-label="Prendre rendez-vous" title="Rendez-vous" data-open="rdv"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10H21M7 2V7M17 2V7M7 15H11"/></svg></button></div></body></html>
