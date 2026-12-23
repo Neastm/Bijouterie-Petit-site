@@ -140,3 +140,32 @@ header.compact button span{display:none}
 }
 .showroom .viewport{overflow:clip;contain:paint}
 .showroom .track{will-change:transform}
+
+/* Un bijou pour toujours — le portrait se fond dans l’ivoire sous la signature. */
+#pour-toujours{
+ position:relative;isolation:isolate;overflow:hidden;
+ --portrait-width:min(100vw,510px);
+ padding-top:calc(var(--portrait-width)*.83)
+}
+#pour-toujours::before{
+ content:"";position:absolute;z-index:-1;pointer-events:none;
+ width:var(--portrait-width);aspect-ratio:3/4;left:50%;transform:translateX(-50%);
+ top:calc(var(--portrait-width)*-.064);
+ background:url("media/cyril-petit.webp") center/contain no-repeat;
+ opacity:.54;filter:saturate(.62);
+ -webkit-mask-image:linear-gradient(to bottom,transparent 4.8%,black 16%,black 49%,#0007 65%,#0002 79%,transparent 96%);
+ mask-image:linear-gradient(to bottom,transparent 4.8%,black 16%,black 49%,#0007 65%,#0002 79%,transparent 96%)
+}
+#pour-toujours .signature p{color:#69421f}
+@media(min-width:511px){
+ #pour-toujours::after{
+  content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;
+  background:linear-gradient(90deg,#ece5d9,transparent 19%,transparent 81%,#ece5d9) center top/var(--portrait-width) 100% no-repeat
+ }
+}
+@media(min-width:850px){
+ #pour-toujours{--portrait-width:min(48vw,560px);padding-block:clamp(48px,5vw,86px)}
+ #pour-toujours::before{left:calc(25% + var(--edge)*.5 - 9.5px)}
+ #pour-toujours::after{width:var(--portrait-width);left:calc(25% + var(--edge)*.5 - 9.5px);transform:translateX(-50%)}
+ #pour-toujours .signature{align-self:start;padding-top:calc(var(--portrait-width)*.83 - clamp(48px,5vw,86px))}
+}
