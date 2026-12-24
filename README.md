@@ -4,4 +4,4 @@ Le site statique complet est dans `dist/`. Les fichiers sont prêts à servir te
 
 La V14 reprend la version Sites du 22 décembre 2026. Le plan affiché est `dist/media/centre.svg`. Les sources des composants de texte et leurs licences sont dans `sources/`. Le dossier Blender concerne l’ancien prototype 3D.
 
-La directive noindex est conservée. Les prises de contact se font par téléphone ou courriel.
+La version de production cible https://bijouteriepetit.com/ sur Cloudflare Pages. La démo GitHub Pages partage la canonique de production. Vérifier les coordonnées du médiateur de la consommation auprès du gérant avant lancement. Les prises de contact se font par téléphone ou courriel.

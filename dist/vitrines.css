@@ -1,6 +1,6 @@
 header{z-index:1100;font-weight:600}
-h1,h2,nav,em{font-weight:500}
-h1{font-size:clamp(3.55rem,min(16vw,9svh),6.5rem);line-height:.96}
+.scene-title,h2,nav,em{font-weight:500}
+.scene-title{font-size:clamp(3.55rem,min(16vw,9svh),6.5rem);line-height:.96}
 .copy{bottom:max(15%,99px)}
 .copy .label{font-size:.8rem;color:#ffe4b9}
 .copy .cta{font-size:.81rem;background:#fff7e9;color:#24150c;border-color:#fff7e9;letter-spacing:.08em;font-weight:700}
@@ -61,7 +61,7 @@ footer{padding-bottom:100px}
 #accueil .scene:first-child{height:100%;object-position:60% 50%}
 #accueil:after{background:linear-gradient(90deg,#120905f5 0%,#1d0e08b8 30%,transparent 72%),linear-gradient(#13090555,transparent 26%,transparent 65%,#0f0602e0)}
 .copy{bottom:auto;top:48%}
-h1{font-size:min(8.7vw,14svh,9rem)}
+.scene-title{font-size:min(8.7vw,14svh,9rem)}
 .tabs{width:min(57vw,630px);gap:22px}
 header{font-size:1rem}
 .dock{display:none}

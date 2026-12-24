@@ -49,8 +49,8 @@ header .logo{position:absolute;left:50%;transform:translateX(-50%)}
 .label{margin:0 0 1.25rem}
 .copy .label{display:flex;align-items:center;gap:15px;color:#ffe5bd}
 i{width:40px;height:1px;background:currentColor}
-h1,h2,nav{font:400 clamp(3rem,10vw,5.25rem)/.97 Cormorant,serif;letter-spacing:-.043em;margin:0}
-h1{font-size:clamp(4rem,min(18vw,10svh),6.5rem);line-height:.86;margin-left:-.04em}
+.scene-title,h2,nav{font:400 clamp(3rem,10vw,5.25rem)/.97 Cormorant,serif;letter-spacing:-.043em;margin:0}
+.scene-title{font-size:clamp(4rem,min(18vw,10svh),6.5rem);line-height:.86;margin-left:-.04em}
 em{display:block;font-weight:400}
 .cta{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 23px;border:1px solid;margin-top:2rem;letter-spacing:.12em;transition:.35s}
 .cta:hover,dialog .cta,#boutique .cta{color:var(--paper);background:var(--ink)}
@@ -109,7 +109,7 @@ header.solid{height:75px}
 header.solid .logo{width:105px}
 .copy{top:51%;transform:translateY(-50%);bottom:auto}
 .copy .label{margin-bottom:30px}
-h1{font-size:min(10vw,16svh,10rem)}
+.scene-title{font-size:min(10vw,16svh,10rem)}
 .copy .cta{margin-top:42px;padding:0 30px;height:55px}
 #accueil:after{background:linear-gradient(90deg,#13090569,transparent 65%),linear-gradient(transparent 70%,#100802ad)}
 .scene{object-position:65% center}
@@ -132,6 +132,6 @@ footer{flex-direction:row}
 .copy{bottom:max(15%,90px)}
 }
 @media(min-width:760px) and (max-height:680px){
-h1{font-size:5.2rem}
+.scene-title{font-size:5.2rem}
 .copy .cta{margin-top:24px}
 }

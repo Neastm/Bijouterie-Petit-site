@@ -22,8 +22,8 @@ async function select(n){
   tabs[i].setAttribute('aria-pressed',i===index)
  })
  const [title,end,link,hash]=chapters[index]
- $('h1').firstChild.nodeValue=title+' '
- $('h1 em').textContent=end
+ $('.scene-title').firstChild.nodeValue=title+' '
+ $('.scene-title em').textContent=end
  $('#discover .action-label').textContent=link
  $('#discover').href='#'+hash
  if(motion())$('.copy>div').animate([{opacity:0,transform:'translateY(12px)'},{opacity:1,transform:'none'}],{duration:540,easing:'cubic-bezier(.22,.75,.19,1)'})

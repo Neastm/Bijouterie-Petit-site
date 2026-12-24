@@ -61,7 +61,7 @@ header{height:52px;top:6px}
 header .logo,header.solid .logo{width:74px}
 .copy{bottom:52px;top:auto;transform:none}
 .copy .label{margin-bottom:8px;font-size:.69rem}
-h1{font-size:min(10vh,3rem)}
+.scene-title{font-size:min(10vh,3rem)}
 .copy .cta{margin-top:12px;min-height:40px;height:40px}
 .controls{bottom:0}
 .showroom{padding:65px 0 4px}
